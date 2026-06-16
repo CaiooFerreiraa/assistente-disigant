@@ -1,0 +1,12 @@
+transformers
+torchaudio==2.10.0
+torchcodec==0.10
+pygame
+torch
+PySoundFile
+sounddevice
+flask
+nltk
+langchain
+langchain-groq
+python-dotenv

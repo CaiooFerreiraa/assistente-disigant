@@ -1,0 +1,111 @@
+{
+    "tema": "Laboratorio de robotica educacional",
+    "descricao": "Base de conhecimento do RoboLab para atendimento sobre uso seguro, monitoramento e boas praticas em laboratorio de robotica educacional.",
+    "saudacoes": [
+        {
+            "entradas": [
+                "oi",
+                "ola",
+                "bom dia",
+                "boa tarde",
+                "boa noite"
+            ],
+            "resposta": "Ola! Eu sou o RoboLab. Posso responder perguntas sobre seguranca, bancada, energia, temperatura, experimentos e registro de atividades no laboratorio de robotica."
+        },
+        {
+            "entradas": [
+                "quem e voce",
+                "o que voce faz",
+                "como voce pode ajudar"
+            ],
+            "resposta": "Sou um chatbot de atendimento para laboratorio de robotica educacional. Ajudo com orientacoes sobre uso da bancada, monitoramento, seguranca e boas praticas durante os experimentos."
+        }
+    ],
+    "fallback": {
+        "entradas": [
+            "nao entendi",
+            "pergunta desconhecida",
+            "fora do tema"
+        ],
+        "resposta": "Nao encontrei uma resposta segura para essa pergunta. Tente perguntar sobre bancada, energia, temperatura, seguranca, experimentos ou registro de atividades."
+    },
+    "perguntas": [
+        {
+            "id": "seguranca_eletrica",
+            "categoria": "seguranca",
+            "pergunta": "Quais cuidados devo ter com energia eletrica no laboratorio?",
+            "variacoes": [
+                "Como evitar riscos eletricos na bancada?",
+                "O que devo verificar antes de ligar equipamentos eletricos?",
+                "Quais sao as regras de seguranca eletrica?"
+            ],
+            "resposta": "Antes de ligar equipamentos, verifique se os cabos estao inteiros, se nao ha fios expostos, se a fonte esta na tensao correta e se a bancada esta seca e organizada. Nunca manipule conexoes energizadas sem orientacao."
+        },
+        {
+            "id": "uso_bancada",
+            "categoria": "bancada",
+            "pergunta": "Como devo usar a bancada de robotica corretamente?",
+            "variacoes": [
+                "Qual e o jeito certo de usar a bancada?",
+                "Como preparar a bancada antes do experimento?",
+                "O que preciso conferir na bancada de robotica?"
+            ],
+            "resposta": "Organize os componentes, confira a alimentacao, separe os cabos necessarios e mantenha apenas os materiais do experimento sobre a bancada. Antes de iniciar, confirme se o circuito foi revisado e se todos sabem a funcao de cada parte."
+        },
+        {
+            "id": "monitoramento_temperatura",
+            "categoria": "temperatura",
+            "pergunta": "Por que monitorar a temperatura dos componentes?",
+            "variacoes": [
+                "Para que serve o monitoramento de temperatura?",
+                "Quando devo me preocupar com a temperatura?",
+                "O que significa temperatura alta no experimento?"
+            ],
+            "resposta": "O monitoramento de temperatura ajuda a identificar aquecimento anormal em motores, placas, reguladores e fontes. Temperatura elevada pode indicar sobrecarga, curto, ventilacao ruim ou uso incorreto do componente."
+        },
+        {
+            "id": "alerta_temperatura",
+            "categoria": "temperatura",
+            "pergunta": "O que fazer quando houver alerta de temperatura alta?",
+            "variacoes": [
+                "Como agir se a temperatura passar do limite?",
+                "O que devo fazer se aparecer alerta termico?",
+                "Como resolver aquecimento excessivo no experimento?"
+            ],
+            "resposta": "Interrompa o experimento com seguranca, desligue a alimentacao se necessario, aguarde o resfriamento e revise conexoes, corrente consumida e esforco mecanico. O experimento so deve ser retomado apos identificar a causa do aquecimento."
+        },
+        {
+            "id": "monitoramento_energia",
+            "categoria": "energia",
+            "pergunta": "Para que serve o monitoramento de energia?",
+            "variacoes": [
+                "Por que medir consumo de energia?",
+                "Qual a importancia de acompanhar a potencia?",
+                "O que o consumo energetico indica no laboratorio?"
+            ],
+            "resposta": "O monitoramento de energia permite acompanhar potencia e consumo durante o experimento. Mudancas bruscas podem indicar sobrecarga, componente travado, erro de montagem ou funcionamento fora do esperado."
+        },
+        {
+            "id": "registro_atividade",
+            "categoria": "registro",
+            "pergunta": "Por que registrar a atividade do laboratorio?",
+            "variacoes": [
+                "Qual a importancia do relatorio da pratica?",
+                "Para que serve o registro da atividade?",
+                "O que deve ser anotado durante o experimento?"
+            ],
+            "resposta": "O registro documenta o que foi feito, quando ocorreu, quais medicoes foram observadas e quais problemas apareceram. Isso facilita avaliacao, repeticao do experimento e comparacao de resultados."
+        },
+        {
+            "id": "boas_praticas_experimento",
+            "categoria": "experimento",
+            "pergunta": "Quais boas praticas devo seguir durante um experimento de robotica?",
+            "variacoes": [
+                "Como conduzir um experimento de robotica com seguranca?",
+                "Quais cuidados tomar durante a pratica?",
+                "Como evitar erros em experimentos de robotica?"
+            ],
+            "resposta": "Planeje o teste antes de ligar a bancada, confira o circuito, use componentes adequados, monitore energia e temperatura, registre observacoes e pare o experimento ao perceber comportamento inesperado."
+        }
+    ]
+}
